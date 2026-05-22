@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "chief_agent": "./app/agents/personalcooker_chief.py:agent"
+  },
+  "env": ".env"
+}
